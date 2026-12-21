@@ -96,7 +96,7 @@ Si una tarea se repite más de dos veces, probablemente ya estoy pensando en có
 
 ## 🏆 GitHub Trophies
 
-[![trophy]((https://github.com/ryo-ma/github-profile-trophy](https://github-profile-trophy.vercel.app/?username=EndoRodrigo&row=2&column=3))
+[![trophy](https://github.com/ryo-ma/github-profile-trophy](https://github-profile-trophy.vercel.app/?username=EndoRodrigo&row=2&column=3)
 
 ---
 
