@@ -50,11 +50,6 @@ Si una tarea se repite más de dos veces, probablemente ya estoy pensando en có
 
 ---
 
-## 🌐 Socials:
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/endorodrigo/)
-
----
 
 ## 💻 Tech Stack
 
@@ -93,13 +88,3 @@ Si una tarea se repite más de dos veces, probablemente ya estoy pensando en có
 ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
 
 ---
-
-## 🏆 GitHub Trophies
-
-[![trophy](https://github.com/ryo-ma/github-profile-trophy](https://github-profile-trophy.vercel.app/?username=EndoRodrigo&row=2&column=3)
-
----
-
-## 🤝 Conectemos
-
-¿Tienes una API por construir o un proceso que quieras automatizar? Escríbeme por [LinkedIn](https://www.linkedin.com/in/endorodrigo/) y conversemos.
