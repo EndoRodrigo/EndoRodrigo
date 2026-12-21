@@ -1,4 +1,12 @@
-# 💫 About Me
+# 👋 ¡Hola! Soy Rodrigo
+
+### Python Developer · FastAPI · Django · Automatización
+
+> Convierto tareas repetitivas y procesos manuales en soluciones de software claras y confiables.
+
+---
+
+## 💫 About Me
 
 🐍👨‍💻 **Python Developer especializado en FastAPI, Django y automatizaciones**, con sólida base **Full Stack**, experiencia previa en desarrollo backend y frontend con **Spring Boot** y en apps móviles con **Flutter**. Me enfoco en construir soluciones **escalables, mantenibles y orientadas a calidad**, aplicando buenas prácticas de arquitectura y testing.
 
@@ -30,6 +38,15 @@
 
 ⚡ Fun fact:
 Si una tarea se repite más de dos veces, probablemente ya estoy pensando en cómo automatizarla 🤖.
+
+---
+
+## 🧭 Cómo trabajo
+
+* 🧩 **Entender antes de programar:** primero el problema, luego la herramienta.
+* 🧼 **Código limpio y mantenible:** fácil de leer, probar y extender.
+* ✅ **Calidad desde el inicio:** pruebas y validaciones como parte del desarrollo.
+* 📝 **Documentación clara:** APIs y procesos que otros puedan usar sin adivinar.
 
 ---
 
@@ -75,4 +92,14 @@ Si una tarea se repite más de dos veces, probablemente ya estoy pensando en có
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
 
+---
 
+## 🏆 GitHub Trophies
+
+[![trophy](https://github-profile-trophy.vercel.app/?username=endorodrigo&theme=onedark&column=-1&margin-w=10&no-frame=true)](https://github.com/ryo-ma/github-profile-trophy)
+
+---
+
+## 🤝 Conectemos
+
+¿Tienes una API por construir o un proceso que quieras automatizar? Escríbeme por [LinkedIn](https://www.linkedin.com/in/endorodrigo/) y conversemos.
